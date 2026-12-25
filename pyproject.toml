@@ -1,0 +1,13 @@
+[project]
+name = "shike"
+version = "1.0.0"
+description = "Food delivery implementation for the software engineering lab"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pylint.main]
+py-version = "3.11"
+ignore = ["tests"]
+
+[tool.pylint.format]
+max-line-length = 120

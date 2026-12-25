@@ -1,0 +1,10 @@
+[run]
+source = shike
+omit =
+    shike/cli.py
+    shike/__main__.py
+
+[report]
+show_missing = True
+skip_covered = True
+fail_under = 80
